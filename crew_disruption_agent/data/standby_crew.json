@@ -1,0 +1,122 @@
+[
+  {
+    "crew_id": "S101",
+    "name": "Capt. David Tan",
+    "role": "Captain",
+    "available_from": "15:30",
+    "qualified_aircraft": ["B787", "B777"],
+    "base": "SIN",
+    "current_location": "SIN",
+    "visa": ["TH", "MY", "ID"],
+    "cost": 900,
+    "standby_type": "HOME_STANDBY"
+  },
+  {
+    "crew_id": "S102",
+    "name": "Capt. Mei Ling",
+    "role": "Captain",
+    "available_from": "16:00",
+    "qualified_aircraft": ["B787"],
+    "base": "SIN",
+    "current_location": "SIN",
+    "visa": ["TH", "MY"],
+    "cost": 850,
+    "standby_type": "AIRPORT_STANDBY"
+  },
+  {
+    "crew_id": "S103",
+    "name": "Capt. Hassan Osman",
+    "role": "Captain",
+    "available_from": "16:30",
+    "qualified_aircraft": ["A350", "A320"],
+    "base": "SIN",
+    "current_location": "SIN",
+    "visa": ["MY", "ID"],
+    "cost": 950,
+    "standby_type": "HOME_STANDBY"
+  },
+  {
+    "crew_id": "S104",
+    "name": "FO James Wong",
+    "role": "First Officer",
+    "available_from": "15:45",
+    "qualified_aircraft": ["B787"],
+    "base": "SIN",
+    "current_location": "SIN",
+    "visa": ["TH", "MY"],
+    "cost": 700,
+    "standby_type": "AIRPORT_STANDBY"
+  },
+  {
+    "crew_id": "S105",
+    "name": "FO Sophia Patel",
+    "role": "First Officer",
+    "available_from": "16:15",
+    "qualified_aircraft": ["B777", "B787"],
+    "base": "SIN",
+    "current_location": "SIN",
+    "visa": ["TH", "MY", "ID"],
+    "cost": 750,
+    "standby_type": "HOME_STANDBY"
+  },
+  {
+    "crew_id": "S106",
+    "name": "FO Yuki Tanaka",
+    "role": "First Officer",
+    "available_from": "16:45",
+    "qualified_aircraft": ["A350"],
+    "base": "SIN",
+    "current_location": "SIN",
+    "visa": ["MY", "TH"],
+    "cost": 800,
+    "standby_type": "HOME_STANDBY"
+  },
+  {
+    "crew_id": "S107",
+    "name": "Cabin Crew - Alice Johnson",
+    "role": "Cabin Crew",
+    "available_from": "15:00",
+    "qualified_aircraft": ["B787", "A350"],
+    "base": "SIN",
+    "current_location": "SIN",
+    "visa": ["TH", "MY", "ID"],
+    "cost": 550,
+    "standby_type": "AIRPORT_STANDBY"
+  },
+  {
+    "crew_id": "S108",
+    "name": "Cabin Crew - Budi Hermawan",
+    "role": "Cabin Crew",
+    "available_from": "15:30",
+    "qualified_aircraft": ["B787"],
+    "base": "SIN",
+    "current_location": "SIN",
+    "visa": ["TH", "MY", "ID"],
+    "cost": 520,
+    "standby_type": "HOME_STANDBY"
+  },
+  {
+    "crew_id": "S109",
+    "name": "Cabin Crew - Catherine Wong",
+    "role": "Cabin Crew",
+    "available_from": "16:00",
+    "qualified_aircraft": ["B777", "A350"],
+    "base": "SIN",
+    "current_location": "SIN",
+    "visa": ["TH", "MY"],
+    "cost": 560,
+    "standby_type": "HOME_STANDBY"
+  },
+  {
+    "crew_id": "S110",
+    "name": "Cabin Crew - Dmitri Petrov",
+    "role": "Cabin Crew",
+    "available_from": "16:30",
+    "qualified_aircraft": ["B787", "B777"],
+    "base": "SIN",
+    "current_location": "SIN",
+    "visa": ["TH", "MY", "ID"],
+    "cost": 540,
+    "standby_type": "HOME_STANDBY"
+  }
+]

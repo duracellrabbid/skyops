@@ -1,0 +1,42 @@
+[
+  {
+    "_scenario": "MIXED — Captain + FO violated (duty time), Cabin Crew compliant",
+    "flight_no": "SQ123",
+    "route": "SIN-BKK",
+    "origin": "SIN",
+    "destination": "BKK",
+    "destination_country": "TH",
+    "original_departure": "14:00",
+    "new_departure": "17:00",
+    "flight_duration_minutes": 90,
+    "aircraft": "B787",
+    "pax_count": 250
+  },
+  {
+    "_scenario": "POSITIVE — all crew fully compliant, no action needed",
+    "flight_no": "SQ234",
+    "route": "SIN-KUL",
+    "origin": "SIN",
+    "destination": "KUL",
+    "destination_country": "MY",
+    "original_departure": "10:00",
+    "new_departure": "12:00",
+    "flight_duration_minutes": 75,
+    "aircraft": "A350",
+    "pax_count": 280
+  },
+  {
+    "_scenario": "NEGATIVE — all crew violated: duty exceeded, insufficient rest, wrong aircraft qual",
+    "flight_no": "SQ345",
+    "route": "SIN-CNX",
+    "origin": "SIN",
+    "destination": "CNX",
+    "destination_country": "TH",
+    "original_departure": "18:00",
+    "new_departure": "19:30",
+    "flight_duration_minutes": 105,
+    "aircraft": "B777",
+    "pax_count": 350
+  }
+]
+

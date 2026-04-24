@@ -1,0 +1,23 @@
+version: '3.9'
+
+services:
+  crew-agent:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: crew-disruption-agent
+    ports:
+      - "8000:8000"
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./crew_disruption_agent/data:/app/crew_disruption_agent/data:ro
+      - ./crew_disruption_agent/logs:/app/crew_disruption_agent/logs
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 5s

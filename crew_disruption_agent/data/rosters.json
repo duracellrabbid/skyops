@@ -1,0 +1,141 @@
+{
+  "SQ123": [
+    {
+      "_note": "VIOLATION: duty time exceeded (arrives 18:30, max_duty_end 18:00)",
+      "crew_id": "C001",
+      "name": "Capt. Ahmad Riza",
+      "role": "Captain",
+      "duty_start": "08:00",
+      "max_duty_end": "18:00",
+      "last_rest_end": "07:00",
+      "qualified_aircraft": ["B787", "B777"],
+      "base": "SIN",
+      "current_location": "SIN",
+      "visa": ["TH", "MY", "ID"]
+    },
+    {
+      "_note": "VIOLATION: insufficient rest (9.5h < 10h required) + duty time borderline",
+      "crew_id": "C002",
+      "name": "FO Sarah Lim",
+      "role": "First Officer",
+      "duty_start": "08:00",
+      "max_duty_end": "19:00",
+      "last_rest_end": "07:30",
+      "qualified_aircraft": ["B787"],
+      "base": "SIN",
+      "current_location": "SIN",
+      "visa": ["TH", "MY"]
+    },
+    {
+      "_note": "COMPLIANT: ample duty buffer (80 min), 10h rest, qualified, visa OK",
+      "crew_id": "C003",
+      "name": "Priya Nair",
+      "role": "Cabin Crew",
+      "duty_start": "09:00",
+      "max_duty_end": "20:00",
+      "last_rest_end": "07:00",
+      "qualified_aircraft": ["B787", "A350"],
+      "base": "SIN",
+      "current_location": "SIN",
+      "visa": ["TH", "MY", "ID", "AU"]
+    },
+    {
+      "_note": "COMPLIANT: ample duty buffer (80 min), 10h rest, qualified, visa OK",
+      "crew_id": "C004",
+      "name": "Wei Bin Tan",
+      "role": "Cabin Crew",
+      "duty_start": "09:00",
+      "max_duty_end": "20:00",
+      "last_rest_end": "07:00",
+      "qualified_aircraft": ["B787"],
+      "base": "SIN",
+      "current_location": "SIN",
+      "visa": ["TH", "MY", "ID"]
+    }
+  ],
+
+  "SQ234": [
+    {
+      "_note": "COMPLIANT: 285 min duty buffer, 11h rest, fully qualified",
+      "crew_id": "C005",
+      "name": "Capt. Raj Kumar",
+      "role": "Captain",
+      "duty_start": "06:00",
+      "max_duty_end": "18:00",
+      "last_rest_end": "01:00",
+      "qualified_aircraft": ["A350", "A320"],
+      "base": "SIN",
+      "current_location": "SIN",
+      "visa": ["MY", "TH", "ID"]
+    },
+    {
+      "_note": "COMPLIANT: 285 min duty buffer, 10.5h rest, fully qualified",
+      "crew_id": "C006",
+      "name": "FO Maria Santos",
+      "role": "First Officer",
+      "duty_start": "06:00",
+      "max_duty_end": "18:00",
+      "last_rest_end": "01:30",
+      "qualified_aircraft": ["A350"],
+      "base": "SIN",
+      "current_location": "SIN",
+      "visa": ["MY", "TH", "ID"]
+    },
+    {
+      "_note": "COMPLIANT: 285 min duty buffer, 11h rest, fully qualified",
+      "crew_id": "C009",
+      "name": "Aisha Mohamed",
+      "role": "Cabin Crew",
+      "duty_start": "06:00",
+      "max_duty_end": "18:00",
+      "last_rest_end": "01:00",
+      "qualified_aircraft": ["A350", "A320"],
+      "base": "SIN",
+      "current_location": "SIN",
+      "visa": ["MY", "TH", "ID", "AU"]
+    }
+  ],
+
+  "SQ345": [
+    {
+      "_note": "VIOLATION: duty time exceeded (arrives 21:15, max_duty 20:30 — over by 45 min)",
+      "crew_id": "C007",
+      "name": "Capt. Michael Chen",
+      "role": "Captain",
+      "duty_start": "12:00",
+      "max_duty_end": "20:30",
+      "last_rest_end": "09:00",
+      "qualified_aircraft": ["B777", "B787"],
+      "base": "SIN",
+      "current_location": "SIN",
+      "visa": ["TH", "MY", "ID", "AU"]
+    },
+    {
+      "_note": "VIOLATION: insufficient rest (9h < 10h required)",
+      "crew_id": "C008",
+      "name": "FO Jennifer Lee",
+      "role": "First Officer",
+      "duty_start": "12:00",
+      "max_duty_end": "22:00",
+      "last_rest_end": "10:30",
+      "qualified_aircraft": ["B777"],
+      "base": "SIN",
+      "current_location": "SIN",
+      "visa": ["TH", "MY"]
+    },
+    {
+      "_note": "VIOLATION: not qualified for B777 (only A320/A350)",
+      "crew_id": "C010",
+      "name": "Nurul Huda",
+      "role": "Cabin Crew",
+      "duty_start": "12:00",
+      "max_duty_end": "22:00",
+      "last_rest_end": "07:00",
+      "qualified_aircraft": ["A320", "A350"],
+      "base": "SIN",
+      "current_location": "SIN",
+      "visa": ["TH", "MY", "ID"]
+    }
+  ]
+}
+
